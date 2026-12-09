@@ -7,8 +7,8 @@
    *IEEE ISCSLP 2026 (Accepted).* [[Paper](https://arxiv.org/abs/2609.21738)]
 
 2. **[RealComm: Benchmarking and Adapting Audio Deepfake Detection over Real Communication Channels](https://wwwwwli.github.io/RealComm/)**<br>
-   **Li Wang**†, Jindong Wang†, Wan Lin†, Kunyu Feng†, Lei Wang, Rizhao Cai, Ce Fang, Jinzhe Xue, Jie Shi, Haizhou Li, Zhizheng Wu. († Equal contribution.)<br>
-   *Submitted to IEEE/ACM Transactions on Audio, Speech, and Language Processing (TASLP).* [[Project](https://wwwwwli.github.io/RealComm/)] [[Paper](https://wwwwwli.github.io/RealComm/downloads/RealComm.pdf)] [[Code](https://github.com/AmphionTeam/RealComm)]
+   **Li Wang**†, Jindong Wang†, Wan Lin†, Kunyu Feng†, Yufan Lin, Lei Wang, Rizhao Cai, Ce Fang, Jinzhe Xue, Jie Shi, Haizhou Li, Zhizheng Wu. († Equal contribution.)<br>
+   *Revised manuscript submitted to IEEE Transactions on Audio, Speech and Language Processing, December 2026.* [[Manuscript](https://wwwwwli.github.io/RealComm/downloads/RealComm.pdf)] [[Earlier arXiv v1](https://arxiv.org/abs/2610.27459v1)] [[Audio examples](https://wwwwwli.github.io/RealComm/#listen)] [[Dataset access](https://huggingface.co/datasets/wli3221134/RealComm)] [[Project repository](https://github.com/AmphionTeam/RealComm)]
 
 3. **[Teffic-Audio: Tell Fact from Fiction](https://arxiv.org/abs/2607.28351)**<br>
    Wan Lin, **Li Wang**, Jindong Wang, Kunyu Feng, Zhizheng Wu.<br>
